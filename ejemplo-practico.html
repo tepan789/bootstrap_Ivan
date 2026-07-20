@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejemplo práctico | Cómo funciona la Web</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="btn btn-warning salto-contenido" href="#contenidoPrincipal">Saltar al contenido</a>
+  <header>
+    <!-- boot Navbar: crea una barra de navegación responsive -->
+    <nav class="navbar navbar-expand-lg" aria-label="Menú principal">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Cómo funciona la Web</a>
+        <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="solicitud-http.html">Solicitud HTTP</a></li>
+            <li class="nav-item"><a class="nav-link" href="servidor-web.html">Servidor web</a></li>
+            <li class="nav-item"><a class="nav-link" href="respuesta-renderizado.html">Renderizado HTML5</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="ejemplo-practico.html">Ejemplo práctico</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <section class="encabezado-pagina">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <!-- boot Badge: identifica la sección actual -->
+            <span class="badge etiqueta-tema mb-3">Práctica</span>
+            <h1 class="display-5 fw-bold">Ejemplo práctico renderizado</h1>
+            <p class="lead mb-0">Esta página simula cómo un sitio sencillo puede combinar contenido, imagen, tabla y formulario después de recibir una respuesta HTTP correcta.</p>
+          </div>
+          <div class="col-lg-5">
+            <img class="img-fluid rounded shadow" src="img/pagina5_pagina_web.jpg" alt="Ejemplo visual de una página web renderizada">
+          </div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main id="contenidoPrincipal" class="container py-5">
+    <section class="mb-5" aria-labelledby="tituloPaginaEjemplo">
+      <div class="row g-4">
+        <article class="col-lg-7">
+          <!-- boot Card: muestra una página de ejemplo con imagen y recursos -->
+          <div class="card tarjeta-contenido h-100">
+            <img class="card-img-top imagen-contenido" src="img/pagina5_pagina_web.jpg" alt="Vista de una página sencilla renderizada">
+            <div class="card-body p-4">
+              <h2 id="tituloPaginaEjemplo" class="h3 fw-bold">Página de ejemplo</h2>
+              <p>Bienvenido a una página sencilla sobre recursos web. Incluye imagen, lista, tabla y formulario.</p>
+              <!-- boot Table: resume los recursos cargados por la página -->
+              <div class="table-responsive">
+                <table class="table table-striped table-hover align-middle mb-0">
+                  <thead class="table-dark">
+                    <tr>
+                      <th scope="col">Recurso</th>
+                      <th scope="col">Función</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>HTML</td><td>Organiza el contenido.</td></tr>
+                    <tr><td>CSS</td><td>Mejora la apariencia.</td></tr>
+                    <tr><td>Imagen</td><td>Apoya la explicación visual.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </article>
+        <aside class="col-lg-5">
+          <!-- boot Card: contiene el formulario con estilos del framework -->
+          <div class="card tarjeta-contenido h-100">
+            <div class="card-body p-4">
+              <h2 class="h3 fw-bold">Formulario de simulación</h2>
+              <!-- boot Alert: confirma el envío del formulario de práctica -->
+              <div id="alertaFormulario" class="alert alert-success d-none" role="alert">Tu simulación fue registrada correctamente.</div>
+              <form id="formularioContacto" class="needs-validation" action="#" method="post" novalidate>
+                <div class="mb-3">
+                  <label class="form-label" for="nombre">Nombre</label>
+                  <input class="form-control" type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+                  <div class="invalid-feedback">Escribe tu nombre para continuar.</div>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label" for="temaAprendido">Tema aprendido</label>
+                  <select class="form-select" id="temaAprendido" name="temaAprendido" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="http">Solicitud HTTP</option>
+                    <option value="servidor">Servidor web</option>
+                    <option value="html5">Renderizado HTML5</option>
+                  </select>
+                  <div class="invalid-feedback">Selecciona un tema.</div>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label" for="mensaje">Mensaje</label>
+                  <textarea class="form-control" id="mensaje" name="mensaje" rows="4" placeholder="Qué aprendiste sobre la Web" required></textarea>
+                  <div class="invalid-feedback">Escribe un mensaje breve.</div>
+                </div>
+                <!-- boot Button: envía el formulario con estados hover y focus -->
+                <button class="btn btn-primary w-100" type="submit">Enviar simulación</button>
+              </form>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section aria-labelledby="tituloRecursos">
+      <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+        <div>
+          <h2 id="tituloRecursos" class="fw-bold">Recursos y contacto</h2>
+          <p class="text-secondary mb-0">Usa el botón para abrir un resumen rápido de buenas prácticas aplicadas.</p>
+        </div>
+        <!-- boot Tooltip: ofrece ayuda breve al pasar el cursor o enfocar el botón -->
+        <button class="btn btn-outline-primary" type="button" data-bs-toggle="tooltip" data-bs-title="Abre una ventana con puntos importantes">Ver ayuda</button>
+        <!-- boot Modal: presenta información adicional sin salir de la página -->
+        <button class="btn btn-primary" type="button" data-bs-toggle="modal" data-bs-target="#modalBuenasPracticas">Abrir resumen</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- boot Modal: muestra buenas prácticas de usabilidad y accesibilidad -->
+  <div class="modal fade" id="modalBuenasPracticas" tabindex="-1" aria-labelledby="tituloModalBuenasPracticas" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <article class="modal-content">
+        <header class="modal-header">
+          <h2 class="modal-title fs-5" id="tituloModalBuenasPracticas">Buenas prácticas aplicadas</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </header>
+        <section class="modal-body">
+          <ul class="mb-0">
+            <li>Diseño responsive con grillas de Bootstrap.</li>
+            <li>Campos de formulario con validación visual.</li>
+            <li>Botones con estados visibles.</li>
+            <li>Imágenes con texto alternativo.</li>
+          </ul>
+        </section>
+        <footer class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Entendido</button>
+        </footer>
+      </article>
+    </div>
+  </div>
+
+  <footer class="pie-pagina py-4">
+    <div class="container text-center">
+      <p class="mb-0">Ejemplo creado con HTML semántico, Bootstrap, tabla, imagen y formulario.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/funciones.js"></script>
+</body>
+</html>
+
